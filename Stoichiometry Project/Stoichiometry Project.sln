@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stoichiometry Project", "Stoichiometry Project.csproj", "{ECDA1F79-EF1E-4FEB-B0B5-5633AE17CC68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoichiometryLibrary", "..\StoichiometryLibrary\StoichiometryLibrary.csproj", "{7D1CD160-2A5F-4C03-8647-3E4730B97027}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ECDA1F79-EF1E-4FEB-B0B5-5633AE17CC68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECDA1F79-EF1E-4FEB-B0B5-5633AE17CC68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECDA1F79-EF1E-4FEB-B0B5-5633AE17CC68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECDA1F79-EF1E-4FEB-B0B5-5633AE17CC68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D1CD160-2A5F-4C03-8647-3E4730B97027}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D1CD160-2A5F-4C03-8647-3E4730B97027}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D1CD160-2A5F-4C03-8647-3E4730B97027}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D1CD160-2A5F-4C03-8647-3E4730B97027}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF3CD2FD-14E8-4597-B6B7-146C134BC787}
+	EndGlobalSection
+EndGlobal
